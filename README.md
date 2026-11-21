@@ -2,7 +2,7 @@
 
 **A full-stack job application tracking platform built with React, Node.js, Express.js and MongoDB.**
 
-ApplyFlow is a job application management platform designed to help job seekers organize their applications, track recruitment progress, manage interview schedules and monitor their career journey in one place.
+ApplyFlow is a job application management platform designed to help job seekers organize their applications, track recruitment progress, manage interview schedules and monitor their career journey in one places.
 
 ## Problem Statement
 
