@@ -57,7 +57,7 @@ const createApplication = async (req, res) => {
             });
         }
 
-        // Create application
+        // Create applications
         const application = await Application.create({
             user: req.user.id,
             companyName,
